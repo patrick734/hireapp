@@ -1,4 +1,4 @@
-# Floor brand files
+# Hire brand files
 
 | File | Use |
 |---|---|
@@ -6,4 +6,4 @@
 | `x-profile.png` | X profile picture, 800×800 |
 | `x-banner.png` | X header, 3000×1000 |
 
-Colours: background #050607, blue #60A5FA, yellow #FACC15. Re-render with `node brand/render.js`.
+Colours: background #050607, green #34D399, violet #A78BFA. Re-render with `node brand/render.js`.
