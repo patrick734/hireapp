@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    hire: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    hire: "0x89CBA5E3D117914D0116cF0210c073F88fb833ED" as `0x${string}` | "",
+    feeVault: "0x6D4381829150784A41061f7EdaB4fDDC6896D75d" as `0x${string}` | "",
     /** The $HIRE token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Hire was deployed at: delivery notes are read from logs from here on. */
-  deployBlock: 0,
+  deployBlock: 19106249,
 
   /** ElyNames on Elysium, for showing names next to wallets and accepting name.ely in forms. */
   elyNames: {
